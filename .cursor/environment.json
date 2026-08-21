@@ -1,0 +1,16 @@
+{
+  "name": "Git & GitHub Crash Course (static site)",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0",
+      "description": "Serves the static site (index.html, styles.css, logo.png) from the repository root on port 8000."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8000
+    }
+  ]
+}
